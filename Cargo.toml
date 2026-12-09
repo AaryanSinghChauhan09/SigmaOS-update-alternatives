@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-update-alternatives"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "update-alternatives-compatible symlink group manager"
+
+[lib]
+name = "sigmaos_update_alternatives"
+path = "src/lib.rs"
+
+[[bin]]
+name = "update-alternatives"
+path = "src/main.rs"

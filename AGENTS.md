@@ -1,0 +1,31 @@
+# AGENTS.md — SigmaOS-update-alternatives
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; feature branches only for work needing tests.
+- Tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- `update-alternatives`-compatible symlink group manager:
+  /var/lib/dpkg/alternatives state files, /etc/alternatives entries,
+  public links, slave links, auto/manual modes, priority best-pick
+  (ties: last-sorted path wins), --install/--remove/--remove-all/
+  --set/--auto/--display/--query/--list/--get-selections/
+  --set-selections/--config, --altdir/--admindir/--instdir/--root/
+  --log/--force/--quiet/--verbose/--debug.
+- Differential-verified against real update-alternatives.

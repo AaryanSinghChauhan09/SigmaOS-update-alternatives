@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-update-alternatives"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "update-alternatives-compatible symlink group manager (/etc/alternatives)"
+upstream = []
+
+[contract]
+provides = ["update-alternatives", "sigmaos-update-alternatives"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields"
