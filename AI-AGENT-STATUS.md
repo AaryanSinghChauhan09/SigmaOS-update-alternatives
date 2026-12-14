@@ -10,9 +10,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** update-alternatives-compatible symlink group manager (/etc/alternatives)
 - **Implementation:** Rust crate — 2 source file(s), ~1485 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** Implement update-alternatives-compatible symlink group manager (2026-12-09)
-- **Working tree:** 2 uncommitted change(s)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** chore: upgrade SigmaOS-update-alternatives to component standard (2026-12-14)
+- **Working tree:** clean
 
 ## Connection status
 
