@@ -29,3 +29,7 @@ cargo fmt --check
   --set-selections/--config, --altdir/--admindir/--instdir/--root/
   --log/--force/--quiet/--verbose/--debug.
 - Differential-verified against real update-alternatives.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-update-alternatives-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
