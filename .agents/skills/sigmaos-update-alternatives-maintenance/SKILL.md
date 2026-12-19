@@ -1,6 +1,6 @@
 ---
 name: sigmaos-update-alternatives-maintenance
-description: Maintain SigmaOS-update-alternatives (system): update-alternatives-compatible symlink group manager (/etc/alternatives)
+description: "Maintain SigmaOS-update-alternatives (system): update-alternatives-compatible symlink group manager (/etc/alternatives)"
 ---
 
 # SigmaOS-update-alternatives Maintenance & Parity Skill
