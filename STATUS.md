@@ -39,3 +39,16 @@ SigmaOS ships two base tracks (Arch pacman / Debian trixie apt). This component'
       and dpkg triggers, not a parallel SigmaOS-only store.
 - [ ] Verify byte/behavior parity against Debian `dpkg --update-alternatives`
       semantics (priority, slave links, `--display`, auto mode).
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields
+- **Test evidence:** cargo test
+- Declared next milestone: KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
