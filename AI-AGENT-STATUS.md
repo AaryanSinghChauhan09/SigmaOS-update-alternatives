@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-update-alternatives
 - **Description:** update-alternatives-compatible symlink group manager (/etc/alternatives)
-- **Implementation:** Rust crate — 2 source file(s), ~1487 LOC
+- **Implementation:** Rust — 3 source file(s), ~1886 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: add Debian-edition readiness section to STATUS.md (2026-12-20)
