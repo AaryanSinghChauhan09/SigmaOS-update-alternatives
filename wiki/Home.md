@@ -4,7 +4,7 @@ update-alternatives-compatible symlink group manager (/etc/alternatives)
 
 ## Overview
 
-`SigmaOS-update-alternatives` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-update-alternatives` — update-alternatives-compatible symlink group manager (/etc/alternatives). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
