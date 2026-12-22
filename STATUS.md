@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  update-alternatives  sigmaos-update-alternatives
+- Provides:  `update-alternatives`, `sigmaos-update-alternatives`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
