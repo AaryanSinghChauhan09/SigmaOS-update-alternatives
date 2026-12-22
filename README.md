@@ -5,7 +5,7 @@ update-alternatives-compatible symlink group manager (/etc/alternatives)
 - **Category:** system
 - **Engine:** component
 - **Language:** rust
-- **Provides:** update-alternatives, sigmaos-update-alternatives
+- **Provides:** `update-alternatives`, `sigmaos-update-alternatives`
 
 Part of the SigmaOS multi-repository component ecosystem.
 
