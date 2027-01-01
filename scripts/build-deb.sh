@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: update-alternatives-compatible symlink group manager
- update-alternatives-compatible symlink group manager
+ SigmaOS component: update-alternatives-compatible symlink group manager
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
