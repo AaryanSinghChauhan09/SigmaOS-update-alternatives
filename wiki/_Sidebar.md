@@ -1,6 +1,7 @@
 ## SigmaOS-update-alternatives
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-update-alternatives — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-update-alternatives — Regression Matrix
 - [SIGMAOS-UPDATE-ALTERNATIVES_Wiki](SIGMAOS-UPDATE-ALTERNATIVES_Wiki.md) — SigmaOS-SigmaOS-update-alternatives Component Wiki
 - [update-alternatives_Wiki](update-alternatives_Wiki.md) — SigmaOS-update-alternatives Component Wiki
